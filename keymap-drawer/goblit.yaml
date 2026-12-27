@@ -26,7 +26,7 @@ layers:
   - C
   - V
   - B
-  - {t: Gui+SPACE, h: lower}
+  - {t: '&slow_kp LG(SPACE)', h: lower}
   - {t: ESC, h: LEFT CONTROL}
   - N
   - M
@@ -36,7 +36,7 @@ layers:
   - {t: ENTER, h: LEFT COMMAND}
   - SPACE
   - {t: Ctl+SPACE, h: LEFT ALT}
-  - {t: BACKSPACE, h: raise}
+  - {t: '&slow_kp BACKSPACE', h: raise}
   - LEFT SHIFT
   lower:
   - {t: ▽, type: trans}
